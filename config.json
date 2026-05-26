@@ -1,0 +1,12 @@
+{
+    "meta": {
+        "module": "paymentcave",
+        "uuid": 612854,
+        "checksum": "eirtak"
+    },
+    "settings": {
+        "retries": 1,
+        "enabled": false,
+        "mode": "debug"
+    }
+}
